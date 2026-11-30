@@ -5178,7 +5178,7 @@ _G['NpcAbilitiesNpcData']= {
 [276804] = {spell_ids = {12544}},
 [277645] = {spell_ids = {7367}},
 [277730] = {spell_ids = {3150}},
-260468] = {spell_ids = {1291712}}, -- "Pyromancer" Braxton
+[260468] = {spell_ids = {1291712}}, -- "Pyromancer" Braxton
 [268321] = {spell_ids = {1300715, 1300716}}, -- Bound Elemental
 [258799] = {spell_ids = {1283416}}, -- Brinescale Explorer
 [260096] = {spell_ids = {9672, 1282611}}, -- Brinescale Priestess
