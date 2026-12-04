@@ -2,7 +2,7 @@
 ## Title: NpcAbilities
 ## Notes: Add abilities to the NPC GameTooltip
 ## Author: Ruben Zantingh
-## Version: 0.1.1
+## Version: 0.1.2 (fan fork)
 ## SavedVariables: NpcAbilitiesOptions
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 ## AddonCompartmentFunc: NpcAbilities_OnAddonCompartmentClick

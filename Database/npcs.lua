@@ -4824,23 +4824,25 @@ _G['NpcAbilitiesNpcData']= {
 [245343] = {spell_ids = {426811}},
 [245490] = {spell_ids = {1238321}},
 [245507] = {spell_ids = {1232745}},
-[245999] = {spell_ids = {1240682, 1241501}},
+[245999] = {spell_ids = {1240682, 1241501, 1303458}},
 [246003] = {spell_ids = {1240687, 1240688, 1240692}},
 [246008] = {spell_ids = {1240738, 1240750}},
 [246016] = {spell_ids = {8988, 1240869, 1304455}},
 [246017] = {spell_ids = {16169, 1241325, 1241329}},
 [246020] = {spell_ids = {1241506, 1241515, 1303350, 1303598, 1303599, 1304398}},
-[246600] = {spell_ids = {14514, 1303551}},
-[246602] = {spell_ids = {1242252}},
+[246600] = {spell_ids = {14514, 1303551, 1303458}},
+[246602] = {spell_ids = {1242252, 1303458}},
 [246664] = {spell_ids = {3391, 8374}},
-[246683] = {spell_ids = {11981}},
+[246683] = {spell_ids = {11981, 1303458}},
 [246748] = {spell_ids = {1263296}},
 [246848] = {spell_ids = {11976, 1267193, 1267199, 1316579}},
-[246888] = {spell_ids = {1303499}},
+[246888] = {spell_ids = {1303499, 1303458}},
+[246931] = {spell_ids = {1303458}},
 [246990] = {spell_ids = {1303458}},
-[246993] = {spell_ids = {11831, 20822}},
-[247001] = {spell_ids = {1303503}},
-[247003] = {spell_ids = {3391}},
+[246992] = {spell_ids = {1303458}},
+[246993] = {spell_ids = {11831, 20822, 1303458}},
+[247001] = {spell_ids = {1303503, 1303458}},
+[247003] = {spell_ids = {3391, 1303458}},
 [247032] = {spell_ids = {17228, 1303266, 1304473}},
 [247126] = {spell_ids = {3391, 6713, 12057, 1303264, 1303266}},
 [247264] = {spell_ids = {12544}},
@@ -4855,6 +4857,7 @@ _G['NpcAbilitiesNpcData']= {
 [249490] = {spell_ids = {1270197}},
 [249493] = {spell_ids = {22766}},
 [249551] = {spell_ids = {24957}},
+[250187] = {spell_ids = {1291730}},
 [250282] = {spell_ids = {324, 2607, 9532}},
 [250283] = {spell_ids = {7159}},
 [250483] = {spell_ids = {3358}},
@@ -5177,4 +5180,174 @@ _G['NpcAbilitiesNpcData']= {
 [276804] = {spell_ids = {12544}},
 [277645] = {spell_ids = {7367}},
 [277730] = {spell_ids = {3150}},
+[260468] = {spell_ids = {1291712}}, -- "Pyromancer" Braxton
+[268321] = {spell_ids = {1300715, 1300716}}, -- Bound Elemental
+[258799] = {spell_ids = {1283416}}, -- Brinescale Explorer
+[260096] = {spell_ids = {9672, 1282611}}, -- Brinescale Priestess
+[258804] = {spell_ids = {6136, 1283934, 1283419, 1283420}}, -- Brinescale Sorceress
+[260042] = {spell_ids = {1282842, 1282860}}, -- Captain Dreadrise
+[258905] = {spell_ids = {1282504, 1282519, 1282511}}, -- Zul'Alai
+[263742] = {spell_ids = {1290533}}, -- Zin'aka
+[258924] = {spell_ids = {15284, 1282615, 1282746}}, -- Var'Taka
+[264172] = {spell_ids = {1283423}}, -- Umbra
+[259979] = {spell_ids = {7357, 412613, 1283366}}, -- Saltseer Murderer
+[259981] = {spell_ids = {1283361, 1283362}}, -- Saltseer Cultist
+[260353] = {spell_ids = {1283681, 1283680}}, -- Saltseer Coroner
+[258849] = {spell_ids = {1283423}}, -- Saltscale Muckdweller
+[258792] = {spell_ids = {1289276, 1289280, 1283407}}, -- Risen Sentry
+[263196] = {spell_ids = {1289213, 1289276, 1302039, 1289322, 1289280}}, -- Profane Necromancer
+[263196] = {spell_ids = {1290978, 1290983, 1290980}}, -- Profane Necromancer
+[268300] = {spell_ids = {1289276, 1289280}}, -- Mindless Gorger
+[260243] = {spell_ids = {1283233, 1283239, 1283266, 1283250, 1283327, 1313471, 1283313, 1283295}}, -- Min'loth the Serpent
+[260214] = {spell_ids = {1283087, 1283086}}, -- Deathless Sorcerer
+[263886] = {spell_ids = {1290980, 1290983, 1290978}}, -- Primeval Elemental
+[268462] = {spell_ids = {1291730, 1301265}}, -- Mana-Rich Frenzy
+[258897] = {spell_ids = {1283390}}, -- Makrura Snapper
+[264177] = {spell_ids = {1291692}},  -- Gill
+[268477] = {spell_ids = {1283073, 1283076}}, -- Deathless Watcher
+[260205] = {spell_ids = {1283073, 1283076}}, -- Deathless Watcher
+[268476] = {spell_ids = {1283087, 1283086}}, -- Deathless Sorcerer
+[260202] = {spell_ids = {1283034, 1283027}}, -- Deathless Marrow
+[268478] = {spell_ids = {1283081, 1283083}}, -- Deathless Guardian
+[260213] = {spell_ids = {1283081, 1283083}}, -- Deathless Guardian
+[258818] = {spell_ids = {1283405}}, -- Chasm Crawler
+[258797] = {spell_ids = {1283413, 1289276, 1283414, 1289280}}, -- Champion of the Deep
+[259987] = {spell_ids = {1283364, 1283365, 1283679}}, -- Saltseer Manhunter
+[264773] = {spell_ids = {16244, 16856, 15548}}, -- Bossman Toof
+[258687] = {spell_ids = {15663, 12057}}, -- Krol'dok Brute
+[257885] = {spell_ids = {16244, 16856, 15548}}, -- Krol'dok Centurion
+[257888] = {spell_ids = {6742, 12167, 12550}}, -- Krol'dok Shaman
+[262716] = {spell_ids = {15663, 12057}}, -- Kroog
+[258968] = {spell_ids = {1282397, 1282387, 1282393, 1282394}}, -- Overlord Mugg
+[262065] = {spell_ids = {13443}}, -- Riding Wolf
+[258038] = {spell_ids = {11428}}, -- Shadowhide Bully
+[258040] = {spell_ids = {13338, 9613}}, -- Shadowhide Curseweaver
+[258966] = {spell_ids = {21049, 1280085, 11428}}, -- Slavecrusher Grox
+[259283] = {spell_ids = {1282082, 13445}}, -- Snarlfang
+[259285] = {spell_ids = {1282082, 1282071}}, -- Terrorhowl
+[258972] = {spell_ids = {8599, 1280011, 1296130, 12057}}, -- Twilight Commander Zarmok
+[258042] = {spell_ids = {1307066, 1307067, 15572}}, -- Twilight Grunt
+[258104] = {spell_ids = {9128, 6713, 1277424}}, -- Twilight Lieutenant
+[258102] = {spell_ids = {14030, 14443, 6660}}, -- Twilight Outrider
+[258100] = {spell_ids = {20787, 20754}}, -- Twilight Warlock
+[259281] = {spell_ids = {9128, 1282076, 12057}}, -- War Handler Ashka
+[268423] = {spell_ids = {20787, 20754}}, -- Zalfan Moonshadow
+[258964] = {spell_ids = {1280356, 1280259}}, -- Nar'gurk
+[255262] = {spell_ids = {15586, 25054}}, -- Alcaz Chaplain
+[255377] = {spell_ids = {15496, 13730}}, -- Alcaz Jailer
+[271784] = {spell_ids = {15496, 1309189, 13730}}, -- Alcaz Jailer
+[255369] = {spell_ids = {13901}}, -- Arcane Servitor
+[274297] = {spell_ids = {9053}}, -- Black Dragon Whelp
+[255702] = {spell_ids = {15716, 1271593, 12466, 9573, 18399, 1275847, 1271604, 3391}}, -- Blazeroar
+[255309] = {spell_ids = {6660, 1264747}}, -- Defias Bounty Hunter
+[255276] = {spell_ids = {3019}}, -- Defias Mercenary
+[271780] = {spell_ids = {1309189, 3019}}, -- Defias Mercenary
+[255271] = {spell_ids = {17165, 14032}}, -- Defias Truthfinder
+[255367] = {spell_ids = {9672}}, -- Frozen Servitor
+[257016] = {spell_ids = {3583, 1271761}}, -- Katerina the Cleaner
+[255366] = {spell_ids = {9053}}, -- Molten Servitor
+[255391] = {spell_ids = {9128, 16856}}, -- Overseer Wrex
+[255364] = {spell_ids = {15736, 6136, 2602, 14034, 12544, 15497, 17740, 1267189, 1267194, 1267192}}, -- Renegade Conjurer
+[255267] = {spell_ids = {3150}}, -- Slavering Hound
+[255373] = {spell_ids = {13323, 12737}}, -- Strashaz Enchantress
+[255995] = {spell_ids = {15572, 1270802}}, -- Strashaz Soldier
+[256236] = {spell_ids = {17620, 12054}}, -- The Questioner
+[255997] = {spell_ids = {1271375, 1271394, 15532, 8398}}, -- Tidemistress Ca'zass
+[247237] = {spell_ids = {8269, 15793}}, -- Blackmaw Berserker
+[255394] = {spell_ids = {13138, 1323676, 1324618}}, -- Blackmaw Champion
+[258516] = {spell_ids = {22373, 9739}}, -- Blackmaw Druid
+[250027] = {spell_ids = {1323656, 6660}}, -- Blackmaw Headhunter
+[258508] = {spell_ids = {15659, 15096}}, -- Blackmaw Shaman
+[258152] = {spell_ids = {11977, 12024}}, -- Blackmaw Spearfisher
+[250023] = {spell_ids = {11977, 11976}}, -- Blackmaw Thrall
+[258329] = {spell_ids = {1302497, 1302500}}, -- Bloated Grizzly
+[268834] = {spell_ids = {1291730}}, -- Bloodstarved Frenzy
+[247198] = {spell_ids = {1277406, 1244416, 5568}}, -- Bonesnout the Unbroken
+[247996] = {spell_ids = {1244482, 1244981, 1244951}}, -- Clawbert
+[258264] = {spell_ids = {8599, 1323651}}, -- Depraved Owlbeast
+[248765] = {spell_ids = {1248000, 1248001, 1247998, 1247252}}, -- Elder Bramblesnap
+[247209] = {spell_ids = {1245940, 1245324, 1245338, 1245883}}, -- Elder Shaman Bloodmane
+[247249] = {spell_ids = {9053}}, -- Felfire Imp
+[268865] = {spell_ids = {1302767}}, -- Festering Swarmer
+[268878] = {spell_ids = {1302787, 1302838}}, -- Flesh Maggot
+[269111] = {spell_ids = {13281, 9532}}, -- Gortek the Apprentice
+[247432] = {spell_ids = {1243229}}, -- Imp
+[247206] = {spell_ids = {1243081, 1243088, 1243079, 1243080, 1243077, 1243090, 1243084, 1243083, 1243076, 1243074, 1243071, 1243082, 1243070, 1243072, 1243068, 1243089, 1243064, 1243067, 1243312}}, -- Impaan the Imprisoner
+[268864] = {spell_ids = {1302759, 1302760, 1302768}}, -- Legashi Plaguebringer
+[258668] = {spell_ids = {1277364, 1277417, 1277431}}, -- Legashi Ritualist
+[255347] = {spell_ids = {12054, 15572}}, -- Legashi Slayer
+[247235] = {spell_ids = {9613, 1310285}}, -- Legashi Subjugator
+[247248] = {spell_ids = {1323802, 11639}}, -- Legashi Summoner
+[269104] = {spell_ids = {8599, 15798}}, -- Moontouched Wanderer
+[247412] = {spell_ids = {14868, 9613}}, -- Mopes
+[255247] = {spell_ids = {1264600}}, -- Swarming Imp
+[250034] = {spell_ids = {744, 22766, 745}}, -- Tunnelweb Matriarch
+[247231] = {spell_ids = {1247169, 1248008, 1248131}}, -- Unbound Spirit
+[247234] = {spell_ids = {1246456, 1247087, 1246362, 9081}}, -- Varrox Bleakhoof
+[247195] = {spell_ids = {1242884, 1242907, 25104, 1302780, 1302783}}, -- Withermaw
+[269151] = {spell_ids = {1303286}}, -- Sabella No-Eyes
+[247207] = {spell_ids = {1245095, 1244482}}, -- Blackmaw Behemoth
+[261774] = {spell_ids = {14112}}, -- Azurepetal Flayer
+[261968] = {spell_ids = {20828, 14112, 1291515}}, -- Azurepetal Sporecaller
+[261770] = {spell_ids = {11831}}, -- Azurepetal Trapper
+[262081] = {spell_ids = {15588, 1310513}}, -- Bolt
+[261974] = {spell_ids = {1310512, 1310267, 1310251}}, -- Cinder
+[262682] = {spell_ids = {22595}}, -- Creeping Sludge
+[261749] = {spell_ids = {1291554, 14099}}, -- Devilsaur
+[261752] = {spell_ids = {14100}}, -- Devilsaur
+[261771] = {spell_ids = {12555}}, -- Diemetradon
+[262127] = {spell_ids = {1287886, 1287872, 1287876, 1287879}}, -- Direhorn Matriarch
+[262300] = {spell_ids = {12553}}, -- Eastgrotto Dweller
+[262301] = {spell_ids = {8599}}, -- Eastgrotto Silverback
+[262188] = {spell_ids = {14112}}, -- Emberleaf Flayer
+[262190] = {spell_ids = {16046, 14112}}, -- Emberleaf Germinator
+[262191] = {spell_ids = {16804}}, -- Emberleaf Scorcher
+[262164] = {spell_ids = {14112}}, -- Emerald Flayer
+[262168] = {spell_ids = {14110, 3583, 14112}}, -- Emerald Harvester
+[262166] = {spell_ids = {14110, 1287496, 14112}}, -- Emerald Overgrowth
+[263714] = {spell_ids = {1290818}}, -- Invisible Stalker
+[263715] = {spell_ids = {1290819}}, -- Invisible Stalker
+[263716] = {spell_ids = {1290822}}, -- Invisible Stalker
+[263717] = {spell_ids = {1290823}}, -- Invisible Stalker
+[261786] = {spell_ids = {14792}}, -- Ironhide Ravasaur
+[253218] = {spell_ids = {6136, 15089}}, -- Izha'Rel
+[261993] = {spell_ids = {12553}}, -- King Op
+[272318] = {spell_ids = {11968}}, -- Living Blaze
+[261809] = {spell_ids = {1291176, 1291167, 1291168, 1291380, 1290506, 1290507, 1290508, 1290509, 1290510, 1290511, 1290512, 1290513, 1291301, 1291274, 1290463, 1290464}}, -- Nanaya
+[272321] = {spell_ids = {1310365}}, -- Noxious Flayer
+[261785] = {spell_ids = {14102}}, -- Plated Stegodon
+[272320] = {spell_ids = {1310354, 1310353}}, -- Purified Horror
+[262197] = {spell_ids = {14112}}, -- Quickpetal Flayer
+[261780] = {spell_ids = {14110, 6607}}, -- Quickpetal Lasher
+[253214] = {spell_ids = {13443, 3604}}, -- Ravasaur Hunter
+[261898] = {spell_ids = {13443, 3604}}, -- Ravasaur Juvenile
+[262689] = {spell_ids = {13443, 3604}}, -- Ravasaur Juvenile
+[262696] = {spell_ids = {13443, 3604}}, -- Ravasaur Juvenile
+[253215] = {spell_ids = {23600, 13443, 3604}}, -- Ravasaur Matriarch
+[262114] = {spell_ids = {13443, 3604}}, -- Ravasaur Trapper
+[262685] = {spell_ids = {13443, 3604}}, -- Ravasaur Trapper
+[262697] = {spell_ids = {13443, 3604}}, -- Ravasaur Trapper
+[272319] = {spell_ids = {13878}}, -- Scorching Elemental
+[262297] = {spell_ids = {1310354, 1310514}}, -- Snowtalon
+[261784] = {spell_ids = {14102}}, -- Spiked Stegodon
+[261781] = {spell_ids = {14797, 14180, 5568}}, -- Tar Crawler
+[261782] = {spell_ids = {14797, 14180}}, -- Tar Hunter
+[261773] = {spell_ids = {7279, 14180}}, -- Tar Lurker
+[261779] = {spell_ids = {14797, 14180, 12747, 11640}}, -- Tar Walker
+[261812] = {spell_ids = {1310513, 1301404, 6535, 12553, 8078}}, -- Thunderhoof
+[261783] = {spell_ids = {14102, 15548}}, -- Thunderstomp Stegodon
+[253201] = {spell_ids = {1294312, 1294313}}, -- Titanosaur
+[261811] = {spell_ids = {1287747, 1287756}}, -- Tor'Rel
+[261750] = {spell_ids = {14100}}, -- Tyranosaur
+[261813] = {spell_ids = {1310365, 3604}}, -- Venomridge
+[272561] = {spell_ids = {1312869, 1312870}}, -- Vitrix
+[279811] = {spell_ids = {3604}}, -- Young Diemetradon
 }
+--[[
+--[x] = {spell_ids = {a, b, c}}, -- name
+--[x] = {spell_ids = {a, b, c}}, -- name
+--[x] = {spell_ids = {a, b, c}}, -- name
+--[x] = {spell_ids = {a, b, c}}, -- name
+--[x] = {spell_ids = {a, b, c}}, -- name
+--[x] = {spell_ids = {a, b, c}}, -- name
+--]]
